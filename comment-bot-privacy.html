@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Instagram comment bot privacy — Forth</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    max-width: 44rem; margin: 0 auto; padding: 2.5rem 1.25rem 5rem;
+    color: #1a1a1a; background: #fff;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e8e8e8; background: #121212; }
+    a { color: #8ab4f8; }
+    .summary { background: #1c1c1c; border-color: #333; }
+  }
+  h1 { font-size: 1.75rem; margin-bottom: .25rem; }
+  h2 { font-size: 1.15rem; margin-top: 2.25rem; }
+  .date { color: #666; font-size: .9rem; margin-top: 0; }
+  .summary { background: #f6f6f6; border: 1px solid #e2e2e2; border-radius: .5rem; padding: 1rem 1.25rem; margin: 1.5rem 0; }
+  ul { padding-left: 1.25rem; }
+  li { margin: .4rem 0; }
+  footer { margin-top: 3rem; font-size: .9rem; color: #666; }
+</style>
+</head>
+<body>
+
+<h1>Instagram comment bot</h1>
+<p class="date">Forth · Effective November 24, 2026 · Last updated November 24, 2026</p>
+
+<div class="summary">
+  <strong>At a glance.</strong> On Instagram accounts we operate, an automated
+  reply answers a comment or message that contains one of our keywords with a
+  short message and a link. It keeps Instagram's id for what it answered for
+  eight days, and nothing about who wrote it.
+</div>
+
+<h2>1. What it is</h2>
+<p>
+  Infobolt LLC ("we") operates Instagram accounts for Forth and related
+  projects. When someone comments a keyword we have announced (for example
+  "MACHINE") on one of our posts or Reels, or sends it to us in a message, an
+  automation we run sends them one direct message with the link they asked
+  for, and may reply under the comment to say the message was sent. It only
+  ever acts on accounts we own.
+</p>
+
+<h2>2. What it stores</h2>
+<ul>
+  <li>Access tokens for our own Instagram accounts, so the automation can reply
+    on our behalf.</li>
+  <li>For each comment or message it answered: Instagram's id for that comment
+    or message, which keyword matched, and whether the reply went out. These
+    records are deleted after eight days.</li>
+  <li>After that, only daily counts remain: how many replies went out per
+    keyword per day.</li>
+</ul>
+
+<h2>3. What it never stores</h2>
+<p>
+  It does not store usernames, profile information, the text of comments or
+  messages, or anything about people who do not use a keyword. It does not
+  build a contact list and does not send follow-up messages. Its logs record
+  ids and counts, not text or names.
+</p>
+
+<h2>4. Where it runs</h2>
+<p>
+  The automation runs on Cloudflare Workers and keeps its data in Cloudflare's
+  storage. Meta's terms and Instagram's own privacy policy govern the Instagram
+  side, including the direct message itself, which lives in your Instagram
+  inbox like any other message.
+</p>
+
+<h2>5. Your choices and contact</h2>
+<p>
+  Do not comment or send the keyword if you do not want the link. You can
+  delete your comment or message at any time; our record of its id disappears
+  within eight days in any case. Questions:
+  <strong><a href="mailto:nikita@infoboltai.com">nikita@infoboltai.com</a></strong>
+</p>
+
+<footer>
+  <a href="./index.html">Forth</a> ·
+  <a href="./privacy.html">Privacy Policy</a> ·
+  <a href="./terms.html">Terms of Use</a>
+</footer>
+
+</body>
+</html>
