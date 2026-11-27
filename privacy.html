@@ -39,9 +39,8 @@
   you share, a random community identifier, and standard authentication and
   connection information. The moderation provider receives post text without
   that identifier. The iOS app checks with Expo for app updates each time it
-  starts, using a random installation identifier. The iOS app also uses limited
-  product analytics unless you
-  turn them off. The Android app does not send these product events to PostHog.
+  starts, using a random installation identifier. The iOS and Android apps also
+  use limited product analytics unless you turn them off.
   We do not sell personal information, show ads, or track you across
   other apps and websites.
 </div>
@@ -177,23 +176,20 @@
 
 <h2>4. Limited product analytics</h2>
 <p>
-  On iOS, unless you turn analytics off, Forth sends a limited set of product
+  On iOS and Android, unless you turn analytics off, Forth sends a limited set of product
   events to PostHog. These events use a random app identifier that is not linked
   to your name or contact information. They help us understand whether app features work
   and where people leave the setup flow.
 </p>
 <p>
-  The Android app does not send these product events to PostHog. This does not
-  stop purchase processing or the information you choose to share in The Room.
-</p>
-<p>
   Events may record that a creator referral link was opened; an onboarding
   screen was reached, or the onboarding page failed to open; a plan-reveal,
   offer, purchase, or restore event occurred; you chose a reason from the short
-  list shown after you close Apple's purchase sheet without subscribing; the
+  list shown after you close the App Store or Google Play purchase sheet without subscribing; the
   dashboard, World, gallery, or The Room was viewed; a reset or game activity
   occurred; a post or reply submission was attempted; the blocker changed; or a
-  reminder was enabled. Limited fields may include the app version, a step
+  reminder was enabled. Limited fields may include the app version, whether the
+  event came from the Android app, a step
   number, which onboarding screen was reached, offer and plan identifiers, the
   reason you chose from that list, game mode, duration, placement count, post
   type, restore outcome, and creator code.
