@@ -29,20 +29,23 @@
 <body>
 
 <h1>Privacy Policy</h1>
-<p class="date">Forth · Effective October 1, 2026 · Last updated November 24, 2026</p>
+<p class="date">Forth · Effective October 1, 2026 · Last updated December 7, 2026</p>
 
 <div class="summary">
   <strong>Privacy at a glance.</strong> Forth keeps its core recovery features on
   your device. There is no app login. Optional web checkout collects a billing
   email and payment details through RevenueCat and Stripe. If you use The Room,
-  the service hosting the feed receives the posts
+  the service hosting the feed receives the posts and upvotes
   you share, a random community identifier, and standard authentication and
   connection information. The moderation provider receives post text without
   that identifier. The iOS app checks with Expo for app updates each time it
   starts, using a random installation identifier. The iOS and Android apps also
-  use limited product analytics unless you turn them off.
-  We do not sell personal information, show ads, or track you across
-  other apps and websites.
+  use limited product analytics unless you turn them off. With analytics on,
+  the iOS app also tells Meta when it is first opened and when a subscription
+  or free trial starts, so we can see whether our own ads on Facebook and
+  Instagram lead to installs. We do not sell personal information or show ads
+  in the app, and the app does not ask to track you across other apps and
+  websites.
 </div>
 
 <h2>1. About this policy</h2>
@@ -124,7 +127,8 @@
 <p>
   Posts are limited to 500 characters and replies are limited to one level.
   Published posts are visible to other people who have access to The Room under
-  the generated handle shown with the post.
+  the generated handle shown with the post. Upvotes are saved with your Room
+  name and deleted with your Room account.
 </p>
 <p>
   A generated handle is pseudonymous, but it does not guarantee anonymity.
@@ -205,6 +209,39 @@
   You can turn analytics off from the Privacy screen. This stops future
   analytics events from being sent; it does not automatically delete events
   already received by PostHog.
+</p>
+
+<h3 id="meta">4.1 Measuring our ads (Meta)</h3>
+<p>
+  We advertise Forth on Facebook and Instagram. To see whether those ads lead
+  to installs, the Forth iOS app includes Meta's software for apps. Unless you
+  turn analytics off, it sends Meta:
+</p>
+<ul>
+  <li>that the app was installed and opened, with how long a session lasted and how the app was opened</li>
+  <li>that a free trial or a subscription started, with the product, the currency and, for a subscription, the price</li>
+  <li>a random identifier Meta creates for this installation, the app version, and basic device and operating-system details</li>
+</ul>
+<p>
+  Forth does not send Meta your assessment responses, plan, ratings,
+  reflections, Reset activity, blocker selections, custom website addresses,
+  browsing history, Room handle or Room posts.
+</p>
+<p>
+  Forth does not ask for permission to track you across other apps and
+  websites, so Meta does not receive your device's advertising identifier from
+  Forth. Install counts for our ads reach Meta through Apple's ad measurement
+  system, which reports them in aggregate.
+</p>
+<p>
+  Meta uses this information to measure our ads and to decide who sees them.
+  Meta's handling of it is described in the
+  <a href="https://www.facebook.com/privacy/policy/">Meta Privacy Policy</a>.
+</p>
+<p>
+  The analytics switch on the Privacy screen turns this off along with product
+  analytics. Turning it off stops future events; it does not delete what Meta
+  already received. The Android app does not include Meta's software.
 </p>
 
 <h2>5. App updates</h2>
@@ -343,6 +380,7 @@
   <li>Moderate community content and enforce the Terms of Use</li>
   <li>Maintain security, prevent abuse, and troubleshoot reliability</li>
   <li>Understand product usage and improve Forth</li>
+  <li>Measure whether our own advertising leads people to install Forth</li>
   <li>Respond to support requests and comply with legal obligations</li>
 </ul>
 <p>
@@ -352,7 +390,9 @@
   <a href="https://resend.com/legal/privacy-policy">Resend</a>, which delivers
   moderation alerts and bug reports to us by email; Anthropic, which processes post text for moderation;
   <a href="https://posthog.com/privacy">PostHog</a>, which processes product
-  analytics; RevenueCat, which manages purchase status and web subscriptions;
+  analytics; <a href="https://www.facebook.com/privacy/policy/">Meta</a>, which
+  receives install and subscription events from the iOS app to measure our ads;
+  RevenueCat, which manages purchase status and web subscriptions;
   Stripe, which processes web payments; Apple, which processes App Store payments
   and provides device services;
   <a href="https://policies.google.com/privacy">Google</a>, which delivers
@@ -374,8 +414,11 @@
   location lookup is disabled.
 </p>
 <p>
-  We do not sell personal information, use it for targeted advertising across
-  unrelated apps or websites, or provide it to data brokers. We may disclose limited
+  We do not sell personal information or provide it to data brokers. We share
+  the limited install and subscription events described in Section 4.1 with
+  Meta so it can measure and deliver our own ads. If the law where you live
+  treats that as sharing for targeted advertising, you can opt out with the
+  analytics switch on the Privacy screen. We may disclose limited
   information if reasonably necessary to comply with law, protect the rights or
   safety of users and others, investigate misuse, or complete a business
   transfer. Where required, we will provide notice of a material change in who
